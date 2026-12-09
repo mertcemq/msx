@@ -1,0 +1,6 @@
+{
+  "name": "Özırmak Ofis Ekranı",
+  "version": "1.0.0",
+  "parameter": "content:https://raw.githubusercontent.com/mertcemq/mertcemq.github.io/main/msx/content.json",
+  "welcome": "none"
+}
